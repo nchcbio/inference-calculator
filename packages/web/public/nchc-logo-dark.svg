@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="68.026" height="52" viewBox="0 0 68.026 52">
+  <defs>
+    <filter id="Path_879" x="51.527" y="3.078" width="16.792" height="17.076" filterUnits="userSpaceOnUse">
+      <feOffset dy="2" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feFlood flood-opacity="0.4"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Path_880" x="0" y="0" width="68.026" height="52" filterUnits="userSpaceOnUse">
+      <feOffset dy="2" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="2" result="blur-2"/>
+      <feFlood flood-opacity="0.502"/>
+      <feComposite operator="in" in2="blur-2"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="NCHC_Logo" data-name="NCHC Logo" transform="translate(-24 -8)">
+    <g id="NCHC_LOGO-2" data-name="NCHC LOGO" transform="translate(30 -0.779)">
+      <g transform="matrix(1, 0, 0, 1, -6, 8.78)" filter="url(#Path_879)">
+        <path id="Path_879-2" data-name="Path 879" d="M406.856,436.28a2.482,2.482,0,0,0,2.422-2.517,2.533,2.533,0,0,0-2.422-2.559,2.494,2.494,0,0,0-2.371,2.559A2.444,2.444,0,0,0,406.856,436.28Z" transform="translate(-346.96 -424.13)" fill="#c43429"/>
+      </g>
+      <g transform="matrix(1, 0, 0, 1, -6, 8.78)" filter="url(#Path_880)">
+        <path id="Path_880-2" data-name="Path 880" d="M128.741,430.7l-.7-2.049H122.4l-2.471,10.014H127.3l-.752-2.238-3.676.048,1.394-5.776Zm-11.275,7.965,2.427-9.968h-2.653l-1.028,4.379-2.89-.049,1.069-4.376h-2.6l-2.568,10.014h2.656l.842-3.676h2.976l-.7,3.676Zm23.295-22.546,1.076-.751c-11.7-7.637-35.967.559-43.376,11.512h3.866c9.18-10.008,26.04-17.845,38.434-10.761Zm4.706,5.176-1.209.185c2.046,20.542-36.668,36.232-47.009,21l30.282-.284v-1.948l-35.269.1c.328,24.273,55.624,8.753,53.206-19.049Zm-50.124,17.37,1.77-.046,2.937-9.967h-2.47l-1.353,4.514-1.349-4.514H92.453l-2.936,10.014,2.512-.046,1.444-5.031Zm13.091-7.965-.7-2.049h-5.6l-2.512,10.014h7.358l-.739-2.238-3.682.05,1.4-5.776Z" transform="translate(-83.52 -408.39)" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>

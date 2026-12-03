@@ -82,15 +82,25 @@ export class ErrorBoundary extends Component<{ children: ReactNode }, { error: u
   }
 }
 
-/** Title and the language switch (demo v8 header). */
+/** NCHC logo, title and the language switch (demo v8 header). The logo follows prefers-color-scheme like the theme. */
 function Header() {
   const tr = useT();
+  const dark = useDarkMode();
   const [{ lang }, dispatch] = useCalc();
   return (
     <Flex component="header" align="center" justify="space-between" gap={8} wrap="wrap" style={{ marginBottom: 8 }}>
-      <Typography.Title level={1} style={{ fontSize: 16, margin: 0 }}>
-        {tr('app.title')}
-      </Typography.Title>
+      <Flex align="center" gap={8}>
+        <img
+          src={`${import.meta.env.BASE_URL}${dark ? 'nchc-logo-dark.svg' : 'nchc-logo.svg'}`}
+          alt={tr('app.logo')}
+          width={37}
+          height={28}
+          style={{ display: 'block', flex: 'none' }}
+        />
+        <Typography.Title level={1} style={{ fontSize: 16, margin: 0 }}>
+          {tr('app.title')}
+        </Typography.Title>
+      </Flex>
       <Segmented<Lang>
         size="small"
         aria-label={tr('aria.lang')}

@@ -1,5 +1,6 @@
 const zhTW = {
   'app.title': '國網推論算力計算機',
+  'app.logo': '國家高速網路與計算中心（NCHC）',
   'aria.lang': '語言',
   // Language names are written in their own language in both locales.
   'lang.zhTW': '中文',

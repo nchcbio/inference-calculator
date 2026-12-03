@@ -2,6 +2,7 @@ import type zhTW from './zh-TW';
 
 const en = {
   'app.title': 'NCHC Inference Calculator',
+  'app.logo': 'National Center for High-performance Computing (NCHC)',
   'aria.lang': 'Language',
   'lang.zhTW': '中文',
   'lang.en': 'English',
